@@ -3,13 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catalyst Workflows — Sales Infrastructure That Books Meetings While You Sleep</title>
-  <meta name="description" content="Done-for-you cold email systems and LinkedIn inbound for B2B founders. No SDR. No guesswork. Just pipeline." />
+  <title>Catalyst Workflows — LinkedIn and Cold Email, Run as One System</title>
+  <meta name="description" content="We fill founder-led B2B calendars from LinkedIn and cold email. One system, run for you, and you approve what goes out." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script>document.documentElement.classList.add('js-on');addEventListener('load',function(){setTimeout(function(){if(!window.__motionReady){document.documentElement.classList.remove('js-on');}},1500);});</script>
+  <style>
+    .hero--collage{position:relative;overflow:hidden;}
+    .hero__collage{position:absolute;inset:-40px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;transform:rotate(-6deg) scale(1.15);opacity:.5;pointer-events:none;}
+    .hero__collage img{width:100%;border-radius:12px;display:block;}
+    .hero__collage div{display:flex;flex-direction:column;gap:18px;}
+    .hero--collage::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,12,20,.82) 0%,rgba(8,12,20,.6) 55%,rgba(8,12,20,.9) 100%);pointer-events:none;}
+    .hero--collage .wrap{position:relative;z-index:2;}
+    .hero--collage .hero__content{text-align:center;margin:0 auto;max-width:980px;}
+    .hero--collage .hero__sub{margin-left:auto;margin-right:auto;}
+    .hero--collage .hero__ctas{justify-content:center;}
+    .hero--collage h1 .amber{color:var(--amber);}
+    .wall-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;}
+    .wall-total{text-align:right;}
+    .wall-total b{display:block;font-family:var(--font-head);font-size:clamp(3rem,7vw,5.5rem);line-height:1;color:var(--amber);letter-spacing:-.04em;}
+    .wall-total span{color:var(--muted-on-dark);font-size:.9rem;}
+    .wall{columns:4 260px;column-gap:18px;margin-top:44px;}
+    .post{position:relative;display:block;break-inside:avoid;margin-bottom:18px;border-radius:14px;overflow:hidden;border:1px solid var(--border-dark);background:#fff;transition:transform .2s ease,box-shadow .2s ease;}
+    .post:hover{transform:translateY(-4px);box-shadow:0 22px 44px -22px rgba(0,0,0,.7);}
+    .post img{width:100%;display:block;}
+    .post__bar{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#0d1320;color:#fff;font-size:.85rem;}
+    .post__bar b{font-family:var(--font-head);font-size:1.05rem;}
+    .post__bar em{font-style:normal;color:var(--muted-on-dark);}
+    .post__rank{position:absolute;top:10px;left:10px;background:var(--amber);color:#111;font-weight:700;font-size:.75rem;padding:4px 8px;border-radius:6px;}
+  </style>
 </head>
 <body>
 
@@ -33,105 +57,112 @@
   </nav>
 
   <!-- ===== HERO ===== -->
-  <header class="hero bg-dark">
-    <div class="hero__grid-bg"></div>
+  <header class="hero hero--collage bg-dark">
+    <div class="hero__collage" aria-hidden="true"><div><img src="img/posts/ryan_outbound_claude.jpg" alt="" /><img src="img/posts/ryan_cold_email_claude.jpg" alt="" /><img src="img/posts/ryan_lead_machine.jpg" alt="" /><img src="img/posts/ryan_sales_system.jpg" alt="" /></div><div><img src="img/posts/ryan_lead_machine.jpg" alt="" /><img src="img/posts/ryan_sales_system.jpg" alt="" /><img src="img/posts/nik_head_of_sales.jpg" alt="" /><img src="img/posts/nik_cmo.jpg" alt="" /></div><div><img src="img/posts/nik_head_of_sales.jpg" alt="" /><img src="img/posts/nik_cmo.jpg" alt="" /><img src="img/posts/nik_mckinsey.jpg" alt="" /><img src="img/posts/nik_sdr.jpg" alt="" /></div><div><img src="img/posts/nik_mckinsey.jpg" alt="" /><img src="img/posts/nik_sdr.jpg" alt="" /><img src="img/posts/ryan_outbound_claude.jpg" alt="" /><img src="img/posts/ryan_cold_email_claude.jpg" alt="" /></div></div>
     <div class="wrap">
       <div class="hero__content">
-        <span class="hero__tag"><span class="dot"></span> B2B Outbound, Done For You</span>
-        <h1>We Build the Sales Infrastructure That Books Meetings While You Sleep.</h1>
-        <p class="hero__sub">Done-for-you cold email systems and LinkedIn inbound for B2B founders. No SDR. No guesswork. Just pipeline.</p>
+        <span class="hero__tag"><span class="dot"></span> The Pipeline System</span>
+        <h1>We fill founder-led B2B calendars from <span class="amber">LinkedIn and cold email.</span></h1>
+        <p class="hero__sub">One system, run for you. Posts your buyers want, a DM to everyone who asks, and cold email that offers something useful before it asks for a call. You approve what goes out.</p>
         <div class="hero__ctas">
-          <a class="btn btn--primary btn--lg" href="#how-it-works">See How It Works <span class="arr">&rarr;</span></a>
-          <a class="btn btn--ghost-dark btn--lg" href="case-studies.html">View Results</a>
+          <a class="btn btn--primary btn--lg" href="#book">Book a Call <span class="arr">&rarr;</span></a>
+          <a class="btn btn--ghost-dark btn--lg" href="#posts">See the Posts</a>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- ===== STATS ROW ===== -->
+  <!-- ===== PROOF ROW ===== -->
   <section class="stats bg-dark">
     <div class="wrap">
       <div class="stats__grid">
         <div class="stat">
-          <div class="stat__num" style="font-size:clamp(1.6rem,2.6vw,2.2rem);">High&#8209;Volume<br>Outreach</div>
-          <div class="stat__label">Multi-domain infrastructure reaching thousands of verified decision-makers every month &mdash; at inbox-primary delivery rates.</div>
+          <div class="stat__num">1M<span class="amber">+</span></div>
+          <div class="stat__label">LinkedIn impressions across our two accounts.</div>
         </div>
         <div class="stat">
-          <div class="stat__num" style="font-size:clamp(1.6rem,2.6vw,2.2rem);">Meetings on<br>Autopilot</div>
-          <div class="stat__label">Qualified calls land on your calendar through agentic reply triage &mdash; no manual chasing, no dropped leads.</div>
+          <div class="stat__num">~5,000</div>
+          <div class="stat__label">People who raised a hand on LinkedIn: comments, DMs and resource requests.</div>
         </div>
         <div class="stat">
-          <div class="stat__num" style="font-size:clamp(1.6rem,2.6vw,2.2rem);">Built on<br><span class="amber">Real Intent</span></div>
-          <div class="stat__label">Every company is checked against your buyer before it gets an email, so outreach goes to businesses that can actually buy.</div>
+          <div class="stat__num">21</div>
+          <div class="stat__label">Sales-qualified calls in 14 days for a US B2B logistics company. No SDR.</div>
         </div>
+      </div>
+      <p style="padding:0 0 28px;color:var(--muted-on-dark);font-size:0.85rem;">LinkedIn figures are from our own accounts. Leads means people who asked for a resource or messaged us, not qualified sales opportunities.</p>
+    </div>
+  </section>
+
+  <!-- ===== POST WALL ===== -->
+  <section class="section bg-dark" id="posts">
+    <div class="wrap">
+      <div class="wall-head">
+        <div>
+          <span class="eyebrow">Real posts. Real comments.</span>
+          <h2 class="section-title">Each one gives something away.<br />Everyone who asks becomes a lead.</h2>
+          <p class="section-intro">Our biggest posts from our own two accounts. Tap any post to see it live on LinkedIn.</p>
+        </div>
+        <div class="wall-total"><b>182,257</b><span>impressions on these 8 posts, with 2,919 comments</span></div>
+      </div>
+      <div class="wall">
+        <a class="post" href="https://lnkd.in/p/eT84jkeD" target="_blank" rel="noopener" aria-label="I run my entire outbound through Claude Code on LinkedIn">
+          <span class="post__rank">#1</span><img src="img/posts/ryan_outbound_claude.jpg" alt="I run my entire outbound through Claude Code" loading="lazy" />
+          <span class="post__bar"><span><b>320</b> comments</span><em>View post &rarr;</em></span>
+        </a>
+        <a class="post" href="https://lnkd.in/p/eyDwBCQU" target="_blank" rel="noopener" aria-label="Cold email + Claude on LinkedIn">
+          <span class="post__rank">#2</span><img src="img/posts/ryan_cold_email_claude.jpg" alt="Cold email + Claude" loading="lazy" />
+          <span class="post__bar"><span><b>496</b> comments</span><em>View post &rarr;</em></span>
+        </a>
+        <a class="post" href="https://lnkd.in/p/eG9ka_vS" target="_blank" rel="noopener" aria-label="I built a lead generation machine inside Claude Code on LinkedIn">
+          <span class="post__rank">#3</span><img src="img/posts/ryan_lead_machine.jpg" alt="I built a lead generation machine inside Claude Code" loading="lazy" />
+          <span class="post__bar"><span><b>334</b> comments</span><em>View post &rarr;</em></span>
+        </a>
+        <a class="post" href="https://lnkd.in/p/ea93ewpw" target="_blank" rel="noopener" aria-label="The complete Claude sales system on LinkedIn">
+          <img src="img/posts/ryan_sales_system.jpg" alt="The complete Claude sales system" loading="lazy" />
+          <span class="post__bar"><span><b>306</b> comments</span><em>View post &rarr;</em></span>
+        </a>
+        <a class="post" href="https://lnkd.in/p/e-JB_brj" target="_blank" rel="noopener" aria-label="The Claude Head of Sales on LinkedIn">
+          <img src="img/posts/nik_head_of_sales.jpg" alt="The Claude Head of Sales" loading="lazy" />
+          <span class="post__bar"><span><b>468</b> comments</span><em>View post &rarr;</em></span>
+        </a>
+        <a class="post" href="https://lnkd.in/p/eX4MrCgG" target="_blank" rel="noopener" aria-label="The Claude CMO on LinkedIn">
+          <img src="img/posts/nik_cmo.jpg" alt="The Claude CMO" loading="lazy" />
+          <span class="post__bar"><span><b>509</b> comments</span><em>View post &rarr;</em></span>
+        </a>
+        <a class="post" href="https://lnkd.in/p/e3FjXUQw" target="_blank" rel="noopener" aria-label="McKinsey-style AI sales team on LinkedIn">
+          <img src="img/posts/nik_mckinsey.jpg" alt="McKinsey-style AI sales team" loading="lazy" />
+          <span class="post__bar"><span><b>299</b> comments</span><em>View post &rarr;</em></span>
+        </a>
+        <a class="post" href="https://lnkd.in/p/e3unnUZZ" target="_blank" rel="noopener" aria-label="Most agencies don’t have an SDR on LinkedIn">
+          <img src="img/posts/nik_sdr.jpg" alt="Most agencies don’t have an SDR" loading="lazy" />
+          <span class="post__bar"><span><b>187</b> comments</span><em>View post &rarr;</em></span>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- ===== MARQUEE RIBBON ===== -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span class="m-item">Cold Email Infrastructure</span><span class="m-dot"></span>
-      <span class="m-item">LinkedIn Inbound</span><span class="m-dot"></span>
-      <span class="m-item">Autonomous Reply Triage</span><span class="m-dot"></span>
-      <span class="m-item">Isolated Domains</span><span class="m-dot"></span>
-      <span class="m-item">Warmed Inboxes</span><span class="m-dot"></span>
-      <span class="m-item">Intent-Based Lists</span><span class="m-dot"></span>
-      <span class="m-item">Claude Personalization</span><span class="m-dot"></span>
-      <span class="m-item">0 Spam Complaints</span><span class="m-dot"></span>
-      <span class="m-item">Booked While You Sleep</span><span class="m-dot"></span>
-      <span class="m-item">Cold Email Infrastructure</span><span class="m-dot"></span>
-      <span class="m-item">LinkedIn Inbound</span><span class="m-dot"></span>
-      <span class="m-item">Autonomous Reply Triage</span><span class="m-dot"></span>
-      <span class="m-item">Isolated Domains</span><span class="m-dot"></span>
-      <span class="m-item">Warmed Inboxes</span><span class="m-dot"></span>
-      <span class="m-item">Intent-Based Lists</span><span class="m-dot"></span>
-      <span class="m-item">Claude Personalization</span><span class="m-dot"></span>
-      <span class="m-item">0 Spam Complaints</span><span class="m-dot"></span>
-      <span class="m-item">Booked While You Sleep</span><span class="m-dot"></span>
-    </div>
-  </div>
-
-  <!-- ===== WHAT WE BUILD ===== -->
-  <section class="section bg-dark" id="how-it-works">
+  <!-- ===== ONE PACKAGE ===== -->
+  <section class="section bg-dark" id="how-it-works" style="padding-top:0;">
     <div class="wrap">
-      <div class="kicker-row">
-        <div>
-          <span class="eyebrow">What we build</span>
-          <h2 class="section-title">Three systems.<br />One predictable pipeline.</h2>
+      <span class="eyebrow">The Pipeline System</span>
+      <h2 class="section-title">LinkedIn brings the warm ones in. Email goes and gets the rest.</h2>
+      <p class="section-intro">Most agencies pick a side. We run both off one system, so the people who see your posts recognise your name when your email lands, and the people your email reaches find a feed that backs it up.</p>
+      <div class="checklist">
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>1. Content that gets asked for</h4><p>We write and publish posts from your account in your voice, each one built around a free resource your buyers actually want.</p></div>
         </div>
-        <p class="section-intro" style="margin-bottom:6px;">We install the outbound engine top founders wish they&rsquo;d built two years ago &mdash; then hand you the keys.</p>
-      </div>
-
-      <div class="cards">
-        <a class="card card--link" href="cold-email.html">
-          <span class="card__index">01</span>
-          <div class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-          </div>
-          <h3>Cold Email Infrastructure</h3>
-          <p>Isolated domains, warmed inboxes, and full authentication that lands in the primary tab &mdash; built to scale without burning your domain.</p>
-          <span class="card__cta">Explore the system <span class="arr">&rarr;</span></span>
-        </a>
-
-        <a class="card card--link" href="linkedin.html">
-          <span class="card__index">02</span>
-          <div class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9v11M4 5.5a1.5 1.5 0 1 0 0-.001"/><path d="M9 20V13a3 3 0 0 1 6 0v7M9 13v7"/><path d="M15 20v-4"/></svg>
-          </div>
-          <h3>LinkedIn Inbound</h3>
-          <p>A rebuilt profile, an authority content engine, and comment-to-DM funnels that turn your network into qualified conversations on autopilot.</p>
-          <span class="card__cta">Explore the system <span class="arr">&rarr;</span></span>
-        </a>
-
-        <div class="card card--muted">
-          <span class="card__index">03</span>
-          <div class="card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3m0 12v3m9-9h-3M6 12H3m13.5-6.5-2 2m-7 7-2 2m11 0-2-2m-7-7-2-2"/><circle cx="12" cy="12" r="3.5"/></svg>
-          </div>
-          <h3>Autonomous Reply Triage</h3>
-          <p>An agentic layer reads every reply, sorts intent, drafts the response, and routes booking-ready leads straight to your calendar &mdash; nothing slips.</p>
-          <span class="card__cta" style="margin-top:auto;padding-top:24px;color:var(--muted-on-dark);">Included in every build</span>
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>2. Every comment gets a DM</h4><p>Everyone who asks gets the resource by DM. The ones who fit your buyer get flagged for a real conversation.</p></div>
+        </div>
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>3. Cold email to the rest</h4><p>Separate sending domains so your main one stays safe, verified lists, and copy that offers something useful first.</p></div>
+        </div>
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>4. You approve every reply</h4><p>The system drafts, you decide. Nothing goes to a warm lead without your sign-off.</p></div>
         </div>
       </div>
     </div>
@@ -232,6 +263,51 @@
       </div>
     </div>
   </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section bg-dark">
+    <div class="wrap">
+      <span class="eyebrow">Questions</span>
+      <h2 class="section-title">What founders ask us first.</h2>
+      <div class="checklist">
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>What do I have to do?</h4><p>Approve the posts and the replies, and take the calls. We write, publish, send and follow up.</p></div>
+        </div>
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>Whose accounts post?</h4><p>Yours. The posts go out from your profile, in your voice, so the trust builds with you.</p></div>
+        </div>
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>Will cold email hurt my domain?</h4><p>No. We send from separate domains set up for it, so your main domain never takes the risk.</p></div>
+        </div>
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>Do I keep the leads?</h4><p>Yes. The content, the lists and every lead are yours.</p></div>
+        </div>
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>Who is this not for?</h4><p>B2C, pre-revenue companies, and anyone who wants to pay only on commission.</p></div>
+        </div>
+        <div class="check">
+          <span class="check__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></span>
+          <div><h4>Do you guarantee a number of calls?</h4><p>No. We never promise a number of calls. What we do commit to: if a campaign is below benchmark at 90 days, we keep optimising it at no extra charge.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOK ===== -->
+  <section class="section bg-dark" id="book" style="padding-top:0;">
+    <div class="wrap">
+      <span class="eyebrow">Book a call</span>
+      <h2 class="section-title">30 minutes. We look at your offer and show you how we would run it.</h2>
+      <div class="calendly-inline-widget" data-url="https://calendly.com/catalystsales/30min?utm_source=website&amp;hide_gdpr_banner=1" style="min-width:320px;height:700px;margin-top:24px;"></div>
+      <p style="margin-top:14px;"><a href="https://calendly.com/catalystsales/30min?utm_source=website">Calendar not loading? Open it here.</a></p>
+    </div>
+  </section>
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer">

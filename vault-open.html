@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Catalyst Vault — Catalyst Workflows</title>
+  <meta name="description" content="Your Catalyst Vault resources." />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js-on');addEventListener('load',function(){setTimeout(function(){if(!window.__motionReady){document.documentElement.classList.remove('js-on');}},1500);});</script>
+  <style>
+    .vault-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:40px;}
+    .vcard{display:flex;flex-direction:column;border:1px solid var(--border-dark);border-radius:14px;overflow:hidden;background:#0d1320;color:#fff;text-decoration:none;transition:transform .2s ease;}
+    .vcard:hover{transform:translateY(-4px);}
+    .vcard img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;background:#fff;display:block;}
+    .vcard__body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1;}
+    .vcard__tag{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);}
+    .vcard h3{font-family:var(--font-head);font-size:1.15rem;margin:0;}
+    .vcard p{color:var(--muted-on-dark);font-size:.92rem;margin:0;flex:1;}
+    .vcard__go{font-weight:600;font-size:.9rem;}
+    .vcard--soon{opacity:.55;pointer-events:none;}
+    .gate{max-width:640px;margin:0 auto;}
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Catalyst Workflows home">
+        <span class="brand__logo-wrap"><img src="logo.png" class="brand__logo" alt="Catalyst Workflows" /></span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="cold-email.html">Cold Email</a></li>
+        <li><a class="nav__link" href="linkedin.html">LinkedIn Inbound</a></li>
+        <li><a class="nav__link" href="case-studies.html">Results</a></li>
+        <li class="nav__cta"><a class="btn btn--primary" href="https://calendly.com/catalystsales/30min?utm_source=vault">Apply to Work With Us</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero hero--page bg-dark">
+    <div class="hero__grid-bg"></div>
+    <div class="wrap">
+      <div class="hero__content">
+        <span class="eyebrow">The Vault</span>
+        <h1>You're in. <span class="amber">Take what you need.</span></h1>
+        <p class="hero__sub">Everything we give away, in one place. Bookmark this page: new resources land here as we post them.</p>
+      </div>
+      <div class="vault-grid">
+        <a class="vcard" href="https://www.notion.so/The-Claude-Code-Outbound-Kit-40079aeaf88781a98dc4cd4415f1c884" target="_blank" rel="noopener">
+          <img src="img/posts/ryan_outbound_claude.jpg" alt="" loading="lazy" />
+          <span class="vcard__body"><span class="vcard__tag">Outbound</span><h3>The Claude Code Outbound Kit</h3><p>The full set: Claude Code skills, prompts and templates for every step of outbound, from finding buyers to handling replies.</p><span class="vcard__go">Open &rarr;</span></span>
+        </a>
+        <a class="vcard" href="https://app.notion.com/p/The-LinkedIn-Content-Playbook-42b79aeaf88781d09358fedfe98de7a3" target="_blank" rel="noopener">
+          <img src="img/posts/li_playbook_came_in.jpg" alt="" loading="lazy" />
+          <span class="vcard__body"><span class="vcard__tag">LinkedIn</span><h3>The LinkedIn Content Playbook</h3><p>How we write posts that get comments from buyers, and how every comment turns into a conversation.</p><span class="vcard__go">Open &rarr;</span></span>
+        </a>
+        <a class="vcard" href="https://www.notion.so/3fd79aeaf88781b1921cc5107b613308" target="_blank" rel="noopener">
+          <img src="img/posts/ryan_lead_machine.jpg" alt="" loading="lazy" />
+          <span class="vcard__body"><span class="vcard__tag">Outbound + data</span><h3>The Claude Code Outbound Machine</h3><p>Built with our data partner GetLeads: pull verified leads and run the whole outbound loop from Claude Code.</p><span class="vcard__go">Open &rarr;</span></span>
+        </a>
+        <div class="vcard vcard--soon">
+          <span class="vcard__body"><span class="vcard__tag">Coming next</span><h3>The Post Writer</h3><p>Give it your offer and a topic. It writes a LinkedIn post in our structure. In the works.</p></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section bg-light">
+    <div class="wrap">
+      <span class="eyebrow">Rather not build it yourself?</span>
+      <h2 class="section-title">We run all of this for you.</h2>
+      <p class="section-intro">Posts your buyers want, a DM to everyone who asks, and cold email that offers something useful before it asks for a call. You approve what goes out.</p>
+      <a class="btn btn--primary btn--lg" href="https://calendly.com/catalystsales/30min?utm_source=vault_open">Book a Call <span class="arr">&rarr;</span></a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__cta">
+        <h2>Ready to stop relying on referrals?</h2>
+        <p>We take on a limited number of founder-led B2B companies each quarter. If pipeline is the thing standing between you and your next stage &mdash; let&rsquo;s build the system.</p>
+        <a class="btn btn--primary btn--lg" href="https://calendly.com/catalystsales/30min?utm_source=vault">Apply to Work With Us <span class="arr">&rarr;</span></a>
+      </div>
+      <div class="footer__bottom">
+        <a class="brand" href="index.html">
+          <span class="brand__logo-wrap"><img src="logo.png" class="brand__logo" alt="Catalyst Workflows" /></span>
+        </a>
+        <div class="footer__links">
+          <a href="index.html">Home</a>
+          <a href="cold-email.html">Cold Email</a>
+          <a href="linkedin.html">LinkedIn Inbound</a>
+          <a href="case-studies.html">Results</a>
+          <a href="kit.html">Free Outbound Kit</a>
+          <a href="https://calendly.com/catalystsales/30min?utm_source=vault">Book a Call</a>
+          <a href="https://www.linkedin.com/in/ryan-paul-catalyst" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <span class="footer__copy">&copy; 2026 Catalyst Workflows. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="motion.js?v=2"></script>
+
+</body>
+</html>
