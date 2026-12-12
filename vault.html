@@ -21,7 +21,16 @@
     .vcard p{color:var(--muted-on-dark);font-size:.92rem;margin:0;flex:1;}
     .vcard__go{font-weight:600;font-size:.9rem;}
     .vcard--soon{opacity:.55;pointer-events:none;}
-    .gate{max-width:640px;margin:0 auto;}
+    .vault-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;}
+    .vault-hero .hero__content{max-width:none;}
+    .vault-list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px;color:var(--muted-on-dark);}
+    .vault-list li{padding-left:28px;position:relative;}
+    .vault-list li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;border-radius:3px;background:var(--amber);}
+    .gate{background:#1a1917;border:1px solid var(--border-dark);border-radius:18px;padding:26px 28px 10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);}
+    .gate__head{font-family:var(--font-head);font-size:1.3rem;color:#fff;margin-bottom:6px;}
+    .gate__alt{font-size:.8rem;margin:6px 0 10px;}
+    .gate__alt a{color:var(--muted-on-dark);}
+    @media (max-width:900px){.vault-hero{grid-template-columns:1fr;gap:32px;}}
   </style>
 </head>
 <body>
@@ -47,13 +56,23 @@
 
   <header class="hero hero--page bg-dark">
     <div class="hero__grid-bg"></div>
-    <div class="wrap">
+    <div class="wrap vault-hero">
       <div class="hero__content">
         <span class="eyebrow">Free. Use it today.</span>
-        <h1>The Catalyst Vault. <span class="amber">Every resource we give away, in one place.</span></h1>
-        <p class="hero__sub">The skills, prompts and playbooks behind posts that have done 1M+ impressions across our two accounts. One form, instant access, and new resources added as we post them.</p>
-        <div class="hero__ctas"><a class="btn btn--primary btn--lg" href="#open">Open the Vault <span class="arr">&rarr;</span></a></div>
+        <h1>The Catalyst <span class="amber">Vault.</span></h1>
+        <p class="hero__sub">Every resource we give away, in one place. The skills, prompts and playbooks behind posts that have done 1M+ impressions across our two accounts. One form, instant access, and new resources added as we post them.</p>
+        <ul class="vault-list">
+          <li>Claude Code skills, prompts and templates for outbound</li>
+          <li>The LinkedIn playbook behind 60 to 82,210 impressions in 16 days</li>
+          <li>New resources added as we post them</li>
+        </ul>
       </div>
+      <div class="gate" id="open">
+        <div class="gate__head">Get instant access</div>
+        <iframe data-tally-src="https://tally.so/embed/dbWA6y?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="460" frameborder="0" marginheight="0" marginwidth="0" title="The Catalyst Vault"></iframe>
+        <p class="gate__alt"><a href="https://tally.so/r/dbWA6y">Form not loading? Open it here.</a></p>
+      </div>
+
     </div>
   </header>
 
@@ -78,15 +97,6 @@
           <span class="vcard__body"><span class="vcard__tag">Coming next</span><h3>The Post Writer</h3><p>Give it your offer and a topic. It writes a LinkedIn post in our structure. In the works.</p></span>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section bg-light" id="open">
-    <div class="wrap gate">
-      <span class="eyebrow">Instant access</span>
-      <h2 class="section-title">Four quick questions. Then you're in.</h2>
-      <iframe data-tally-src="https://tally.so/embed/dbWA6y?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="460" frameborder="0" marginheight="0" marginwidth="0" title="The Catalyst Vault"></iframe>
-      <p style="margin-top:18px;"><a href="https://tally.so/r/dbWA6y">Form not loading? Open it here.</a></p>
     </div>
   </section>
 
