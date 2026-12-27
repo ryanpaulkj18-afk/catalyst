@@ -1,174 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cold Email Infrastructure — Catalyst Workflows</title>
-  <meta name="description" content="Isolated domains, warmed inboxes, full authentication, and agentic reply triage. Cold email infrastructure built to actually land." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <script>document.documentElement.classList.add('js-on');addEventListener('load',function(){setTimeout(function(){if(!window.__motionReady){document.documentElement.classList.remove('js-on');}},1500);});</script>
-</head>
-<body>
-
-  <!-- ===== NAVIGATION ===== -->
-  <nav class="nav">
-    <div class="nav__inner">
-      <a class="brand" href="index.html" aria-label="Catalyst Workflows home">
-        <span class="brand__logo-wrap"><img src="logo.png" class="brand__logo" alt="Catalyst Workflows" /></span>
-      </a>
-      <ul class="nav__links" id="navLinks">
-        <li><a class="nav__link" href="index.html">Home</a></li>
-        <li><a class="nav__link active" href="cold-email.html">Cold Email</a></li>
-        <li><a class="nav__link" href="linkedin.html">LinkedIn Inbound</a></li>
-        <li><a class="nav__link" href="case-studies.html">Results</a></li>
-        <li class="nav__cta"><a class="btn btn--primary" href="https://calendly.com/catalystsales/30min?utm_source=website">Apply to Work With Us</a></li>
-      </ul>
-      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- ===== HERO ===== -->
-  <header class="hero hero--page bg-dark">
-    <div class="hero__grid-bg"></div>
-    <div class="wrap">
-      <div class="hero__content">
-        <span class="eyebrow">Cold Email Infrastructure</span>
-        <h1>Cold Email Infrastructure Built to Actually Land.</h1>
-        <p class="hero__sub">Most cold email fails for one reason: it never reaches the inbox. We engineer the entire delivery layer &mdash; isolated sending domains, fully warmed inboxes, and airtight authentication &mdash; so your message lands in the primary tab and reads like it was written by a human, because the intent behind it is real.</p>
-        <div class="hero__ctas">
-          <a class="btn btn--primary btn--lg" href="https://calendly.com/catalystsales/30min?utm_source=website">Apply to Work With Us <span class="arr">&rarr;</span></a>
-          <a class="btn btn--ghost-dark btn--lg" href="case-studies.html">See the Results</a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- ===== MARQUEE RIBBON ===== -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track">
-      <span class="m-item">Isolated Domains</span><span class="m-dot"></span>
-      <span class="m-item">Warmed Inboxes</span><span class="m-dot"></span>
-      <span class="m-item">SPF / DKIM / DMARC</span><span class="m-dot"></span>
-      <span class="m-item">Intent-Based Lists</span><span class="m-dot"></span>
-      <span class="m-item">Claude Personalization</span><span class="m-dot"></span>
-      <span class="m-item">Agentic Reply Triage</span><span class="m-dot"></span>
-      <span class="m-item">Primary-Tab Delivery</span><span class="m-dot"></span>
-      <span class="m-item">0 Spam Complaints</span><span class="m-dot"></span>
-      <span class="m-item">Isolated Domains</span><span class="m-dot"></span>
-      <span class="m-item">Warmed Inboxes</span><span class="m-dot"></span>
-      <span class="m-item">SPF / DKIM / DMARC</span><span class="m-dot"></span>
-      <span class="m-item">Intent-Based Lists</span><span class="m-dot"></span>
-      <span class="m-item">Claude Personalization</span><span class="m-dot"></span>
-      <span class="m-item">Agentic Reply Triage</span><span class="m-dot"></span>
-      <span class="m-item">Primary-Tab Delivery</span><span class="m-dot"></span>
-      <span class="m-item">0 Spam Complaints</span><span class="m-dot"></span>
-    </div>
-  </div>
-
-  <!-- ===== FEATURES GRID ===== -->
-  <section class="section bg-dark" style="padding-top:30px;">
-    <div class="wrap">
-      <span class="eyebrow">The infrastructure</span>
-      <h2 class="section-title">Six layers between you and the inbox.</h2>
-      <p class="section-intro">Deliverability isn&rsquo;t a setting &mdash; it&rsquo;s an architecture. Here&rsquo;s every piece we build and own on your behalf.</p>
-
-      <div class="features">
-        <div class="feature">
-          <span class="feature__num">01</span>
-          <h3>Isolated Domains</h3>
-          <p>Sending is spread across twenty separate domains, fully insulated from your primary brand domain. One never drags down the others &mdash; and your root domain stays pristine.</p>
-        </div>
-        <div class="feature">
-          <span class="feature__num">02</span>
-          <h3>Warmed Inboxes</h3>
-          <p>Sixty inboxes, gradually warmed to build genuine sending reputation before a single prospect is touched. Volume scales without ever tripping a provider&rsquo;s spam threshold.</p>
-        </div>
-        <div class="feature">
-          <span class="feature__num">03</span>
-          <h3>Full SPF / DKIM / DMARC</h3>
-          <p>Every domain is authenticated end to end. Mailbox providers can verify exactly who you are, which is the difference between the primary tab and the spam folder.</p>
-        </div>
-        <div class="feature">
-          <span class="feature__num">04</span>
-          <h3>Intent-Based List Building</h3>
-          <p>We don&rsquo;t spray a bought list. Prospects are sourced on live buying signals &mdash; hiring, funding, tech moves &mdash; so you reach people already primed to act.</p>
-        </div>
-        <div class="feature">
-          <span class="feature__num">05</span>
-          <h3>Claude Personalization</h3>
-          <p>Every message is personalized at scale through the Claude API &mdash; researched, specific, and human. No &ldquo;Hi {FirstName}&rdquo; templates that get instantly deleted.</p>
-        </div>
-        <div class="feature">
-          <span class="feature__num">06</span>
-          <h3>Agentic Reply Triage</h3>
-          <p>An autonomous agent reads every reply, classifies intent, drafts a response, and pushes booking-ready leads to your calendar. Interested prospects never go cold.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== HOW IT WORKS TIMELINE ===== -->
-  <section class="section bg-light">
-    <div class="wrap">
-      <span class="eyebrow">How it works</span>
-      <h2 class="section-title">From zero to live sends in four weeks.</h2>
-      <p class="section-intro" style="color:var(--muted-on-light);">No shortcuts on warmup &mdash; that patience is exactly why our campaigns keep landing while others burn out.</p>
-
-      <div class="timeline" style="--border-dark: rgba(8,12,20,0.12);">
-        <div class="tl-step">
-          <div class="tl-step__dot" style="background:#fff;"></div>
-          <div class="tl-step__when">Week 1</div>
-          <h3 style="color:var(--text-on-light);">Domain &amp; Inbox Setup</h3>
-          <p style="color:var(--muted-on-light);">We register and configure all twenty domains and sixty inboxes, wire up SPF, DKIM and DMARC, and lock down the technical foundation end to end.</p>
-        </div>
-        <div class="tl-step">
-          <div class="tl-step__dot" style="background:#fff;"></div>
-          <div class="tl-step__when">Weeks 2&ndash;4</div>
-          <h3 style="color:var(--text-on-light);">Warmup Period</h3>
-          <p style="color:var(--muted-on-light);">Inboxes are warmed gradually to build authentic reputation with mailbox providers. Meanwhile we build your intent-based list and write your sequences.</p>
-        </div>
-        <div class="tl-step tl-step--amber">
-          <div class="tl-step__dot" style="background:#fff;"></div>
-          <div class="tl-step__when">Week 4+</div>
-          <h3 style="color:var(--text-on-light);">Live Sends Begin</h3>
-          <p style="color:var(--muted-on-light);">Personalized campaigns go live, reply triage switches on, and qualified meetings start landing on your calendar. You review wins &mdash; we run the engine.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer__cta">
-        <h2>Ready to stop relying on referrals?</h2>
-        <p>We take on a limited number of founder-led B2B companies each quarter. If pipeline is the thing standing between you and your next stage &mdash; let&rsquo;s build the system.</p>
-        <a class="btn btn--primary btn--lg" href="https://calendly.com/catalystsales/30min?utm_source=website">Apply to Work With Us <span class="arr">&rarr;</span></a>
-      </div>
-      <div class="footer__bottom">
-        <a class="brand" href="index.html">
-          <span class="brand__logo-wrap"><img src="logo.png" class="brand__logo" alt="Catalyst Workflows" /></span>
-        </a>
-        <div class="footer__links">
-          <a href="index.html">Home</a>
-          <a href="cold-email.html">Cold Email</a>
-          <a href="linkedin.html">LinkedIn Inbound</a>
-          <a href="case-studies.html">Results</a>
-          <a href="kit.html">Free Outbound Kit</a>
-          <a href="https://calendly.com/catalystsales/30min?utm_source=website">Book a Call</a>
-          <a href="https://www.linkedin.com/in/ryan-paul-catalyst" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-        <span class="footer__copy">&copy; 2026 Catalyst Workflows. All rights reserved.</span>
-      </div>
-    </div>
-  </footer>
-
-  <script src="motion.js?v=2"></script>
-
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cold email for B2B founders | Catalyst Workflows</title><meta property="og:title" content="Cold email for B2B founders | Catalyst Workflows"><meta property="og:description" content="We send cold emails to the people you want as clients, and keep going until they're interested."><meta property="og:type" content="website"><link rel="icon" href="/logo.png"><meta name="description" content="We send cold emails to the people you want as clients, and keep going until they're interested."><script>try{if(localStorage.theme==="dark")document.documentElement.classList.add("dk")}catch(e){}</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=Outfit:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="site.css">
+<style>
+.inst{--b:#E3E7EF;margin:0;container-type:inline-size;font-family:'Outfit',var(--sans);color:#141B2D;background:#F6F8FC;border-radius:18px;overflow:hidden;display:flex;text-align:left;line-height:1.3;box-shadow:0 0 0 1px rgba(30,40,70,.1),0 2px 6px rgba(40,25,10,.05),0 50px 90px -40px rgba(50,30,10,.45)}.inst p,.hero .inst p,.pan .inst p{margin:0;padding:0;opacity:1;font-size:14px;line-height:1.3;color:#626C82;max-width:none}
+.is{width:62px;flex:none;background:#fff;border-right:1px solid var(--b);display:flex;flex-direction:column;align-items:center;gap:19px;padding:15px 0}.av{width:34px;height:34px;border-radius:9px;background:#F8D2B4}.ii{width:21px;height:21px;fill:none;stroke:#55607A;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round;display:block}.on{background:#DDE8FF;border-radius:9px;padding:8px}.on .ii{stroke:#2B62F0}.bd{position:relative}.bd q{quotes:none;position:absolute;left:4px;top:-10px;background:#E5343D;color:#fff;font-size:10.5px;font-weight:600;border-radius:9px;padding:1px 5px}
+.im{flex:1;min-width:0}.ih{display:flex;align-items:center;gap:10px;height:62px;padding:0 22px;background:#fff;border-bottom:1px solid var(--b)}.ih b{font-size:19px;font-weight:500;margin-right:auto}.inst .cr,.inst .r,.inst .dd{background:#fff;border:1px solid var(--b);border-radius:9px;padding:8px 13px;font-size:13.5px;color:#414B61;box-shadow:0 1px 2px rgba(20,30,60,.05);white-space:nowrap}.gl{background:#0B4DF5;color:#fff;border-radius:9px;padding:9px 16px;font-size:13.5px;font-weight:500;white-space:nowrap}
+.ib{padding:18px 22px 24px}.it{display:flex;gap:10px;margin-bottom:16px}.dd{margin-right:auto}.dd:after{content:"";display:inline-block;width:5px;height:5px;border:solid;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 0 3px 9px}.io{background:#E9EDF5;border-radius:15px;padding:18px}.iot{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.iot b{font-size:19px;font-weight:500}.iot span{font-size:13px;color:#55607A}
+.ics{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.ic,.ics2{background:#fff;border-radius:12px;box-shadow:0 1px 2px rgba(20,30,60,.05)}.ic{padding:18px 16px;min-width:0}.inst p i{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:7px}.inf{width:14px;height:14px;fill:none;stroke:#99A2B5;stroke-width:2;stroke-linecap:round;display:inline-block;vertical-align:-2px;margin-left:6px}.iv{font-size:29px;font-weight:500;letter-spacing:-.02em;margin:12px 0 7px;white-space:nowrap;display:flex;align-items:baseline}.iv s{text-decoration:none;color:#B5BDCD;font-size:17px;font-weight:400;margin:0 6px}.iv em{font-style:normal;font-size:17px;color:#626C82}.inst .ip{font-size:12px;letter-spacing:-.01em;white-space:nowrap}.ip b{font-weight:500;color:#23875A}.ip b.bad{color:#D13A45}
+.ics2{margin-top:12px;display:grid;grid-template-columns:1.25fr 1fr;gap:52px;padding:22px 30px 18px}.ich p b{color:#141B2D;font-weight:500;font-size:16px;margin-left:5px}.ig{position:relative;margin:20px 0 0 30px}.ig svg{display:block;width:100%;height:132px;overflow:visible}.ig small{position:absolute;right:calc(100% + 9px);font-size:12px;color:#7D879B}.ig .t{top:-6px}.ig .z{bottom:-6px}.ig u{position:absolute;width:7px;height:7px;border-radius:9px;transform:translate(-50%,-50%)}.ix{display:flex;justify-content:space-between;margin:10px 0 0 30px;font-size:12px;color:#7D879B}
+.iln{fill:none;stroke-width:2;vector-effect:non-scaling-stroke}.ar{opacity:0}.in .ar{animation:fd .9s .5s forwards}@keyframes fd{to{opacity:1}}.inst svg{animation:none}.ig svg{clip-path:inset(-10px 100% -10px 0)}.in .ig svg{animation:wipe 1.8s .2s var(--ease) forwards}@keyframes wipe{to{clip-path:inset(-10px -10px -10px 0)}}
+.mini{display:block;padding:16px;width:min(470px,100%);background:#E9EDF5}.mini .ics{grid-template-columns:1fr 1fr}.mini .ics2{grid-template-columns:1fr;padding:18px 22px}
+@container(max-width:980px){.im .ics{grid-template-columns:repeat(3,1fr)}}@container(max-width:640px){.is,.r,.cr,.mini .inf{display:none}.ih{height:54px;padding:0 16px}.ib{padding:14px 12px 16px}.io{padding:13px}.im .ics{grid-template-columns:1fr 1fr;gap:9px}.im .ic:first-child{grid-column:1/-1}.ic{padding:14px 12px}.iv{font-size:25px}.iv em,.iv s{font-size:15px}.ip{white-space:normal!important}.ics2{grid-template-columns:1fr;gap:28px;padding:18px 16px}.ig svg{height:104px}}
+@media(prefers-reduced-motion:reduce){.ar{opacity:1}.ig svg{clip-path:none}}
+.hero{padding-top:70px;text-align:center}.hero h1{margin:0 auto;max-width:12em}.hero h1 em{display:block;color:var(--ord)}.sub{font-size:21px;line-height:1.5;color:var(--mute);margin:24px auto 30px;max-width:31em;text-wrap:balance}.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}.sec{padding-top:120px}.lead{color:var(--mute);font-size:19px;margin-top:16px;max-width:34em}.note{font-size:15px;color:var(--mute);margin:20px auto 0;max-width:46em;text-align:center;text-wrap:balance}
+.bx{max-width:820px;margin:58px auto 0;background:var(--card);border-radius:22px;box-shadow:0 0 0 1px rgba(60,40,20,.07),var(--lift);text-align:left;overflow:hidden}.bh{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}.bh b{font-weight:600;font-size:18px}.bh span{color:var(--mute);font-size:15px}
+.rw{display:grid;grid-template-columns:42px 1fr auto;gap:14px;align-items:center;padding:16px 24px;animation:ri .6s var(--d) var(--ease) both}.rw+.rw{border-top:1px solid #EFEAE1}@keyframes ri{from{opacity:0;transform:translateY(16px)}}.rw i{width:42px;height:42px;border-radius:99px;background:#EFE7DB;display:grid;place-items:center;font-style:normal;font-weight:600;color:#6B4A33}.rw b{display:block;font-weight:600;line-height:1.35}.rw div span{color:var(--mute);font-size:16px;line-height:1.4;display:block}.rw em{font-style:normal;font-size:15px;font-weight:500;padding:6px 12px;border-radius:9px;background:#EFEAE1;color:var(--mute);animation:ri .5s calc(var(--d) + .5s) var(--ease) both}.rw em.y{background:#F26A21;color:#1B0E05}
+.pr{display:grid;grid-template-columns:repeat(3,1fr);border-radius:26px;overflow:hidden;background:#F26A21;color:#1B0E05;margin-top:28px}.pr>div{padding:44px 36px}.pr>div+div{border-left:1px solid rgba(27,14,5,.2)}.pr b{display:block;font:500 clamp(68px,8vw,112px)/.9 var(--serif);letter-spacing:-.055em;font-variant-numeric:lining-nums}.pr h3{margin-top:18px}.pr p{margin-top:14px}
+.yq{margin:28px 0 0;padding:44px;background:var(--card);border-radius:26px;box-shadow:0 0 0 1px rgba(60,40,20,.07),var(--lift)}.yq blockquote{margin:0;font:500 clamp(23px,2.6vw,31px)/1.35 var(--serif);letter-spacing:-.015em}.yq figcaption{display:flex;gap:14px;align-items:center;margin-top:26px;color:var(--mute);font-size:16px}.yq img{border-radius:99px;flex:none}.yq b{display:block;color:var(--ink);font-weight:600}
+.do{margin-top:44px;border-top:1px solid var(--line)}.do div{display:grid;grid-template-columns:1fr 1.3fr;gap:28px;padding:28px 4px;border-bottom:1px solid var(--line);align-items:baseline}.do strong{font:500 clamp(27px,3vw,38px)/1.1 var(--serif);letter-spacing:-.03em}.do p{color:var(--mute);font-size:18px}
+.gu{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;background:#1E1914;color:#FFF8F0;border-radius:28px;padding:60px}.gu .n{color:#D8CDBF;font-size:19px;margin-top:20px}.gu dl{margin:0;display:grid;gap:22px}.gu dt{font-weight:600}.gu dd{margin:4px 0 0;color:#D8CDBF}
+.wk{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}.wk div{border-top:3px solid var(--or);padding-top:20px}.wk small{font-size:16px;color:var(--ord);font-weight:500}.wk h3{margin:4px 0 8px}.wk p{color:var(--mute)}
+.book{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}.book p{font-size:19px;color:var(--mute);margin-top:18px}.cal{background:var(--card);border-radius:22px;box-shadow:0 0 0 1px rgba(60,40,20,.07),var(--lift);overflow:hidden;min-height:680px}
+@media(max-width:900px){.hero{padding-top:46px}.sec{padding-top:84px}.pr,.gu,.wk,.book{grid-template-columns:1fr}.pr>div{padding:30px 26px}.pr>div+div{border-left:0;border-top:1px solid rgba(27,14,5,.2)}.gu{padding:36px 26px;gap:34px}.do div{grid-template-columns:1fr;gap:8px}.bx{margin-top:42px}.yq{padding:28px 24px}.rw{padding:14px 16px;grid-template-columns:1fr auto;gap:10px}.rw i{display:none}.bh{padding:16px}}
+@media(prefers-reduced-motion:reduce){.rw,.rw em{animation:none}}
+@container(min-width:981px){.im .ics{grid-template-columns:repeat(4,1fr)}}@container(max-width:980px){.im .ics{grid-template-columns:1fr 1fr}.im .ic:first-child{grid-column:auto}}@media(min-width:861px){.pr{grid-template-columns:1fr 1fr!important}}</style></head><body><nav class="nav" aria-label="Main"><a href="/"><b>Catalyst Workflows</b></a><div class="links"><a href="linkedin-content.html">LinkedIn</a><a href="cold-email.html">Cold email</a><a href="/#results">Results</a><details><summary>Free tools</summary><div class="drop"><a href="ghostwriter.html">Claude Ghostwriter<span>Write posts in your own voice</span></a><a href="kit.html">Outbound Kit<span>The skills we run cold email with</span></a><a href="vault.html">The Vault<span>Everything we give away</span></a></div></details><button type="button" class="tg tm" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mo" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/><g class="su"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M18.7 5.3l-1.5 1.5M6.8 17.2l-1.5 1.5"/></g></svg>Dark mode</button></div><button type="button" class="tg" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mo" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/><g class="su"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M18.7 5.3l-1.5 1.5M6.8 17.2l-1.5 1.5"/></g></svg></button><button class="menu" aria-expanded="false">Menu</button><a class="b s" href="#book">Book a call</a></nav>
+<main><section class="w hero"><h1>20 interested buyers in 90 days, <em>or we work for free.</em></h1><p class="sub">We email the people you want as clients and sort the replies. You talk to the ones who are interested.</p><div class="cta"><a class="b" href="#book">Book a call <i>→</i></a><a class="b l" href="#promise">How the promise works</a></div>
+<figure class="bx"><div class="bh"><b>Your replies</b><span>Sorted as they come in</span></div><div class="rw" style="--d:0.50s"><i>O</i><div><b>Operations director</b><span>Yes, send it over. Good timing actually.</span></div><em class="y">Interested</em></div><div class="rw" style="--d:1.05s"><i>O</i><div><b>Office manager</b><span>I'm out until Monday the 4th.</span></div><em class="a">Away</em></div><div class="rw" style="--d:1.60s"><i>F</i><div><b>Founder</b><span>Can you do a call on Thursday?</span></div><em class="y">Interested</em></div><div class="rw" style="--d:2.15s"><i>F</i><div><b>Finance lead</b><span>Not this quarter, try me in spring.</span></div><em class="l">Later</em></div><div class="rw" style="--d:2.70s"><i>M</i><div><b>Managing director</b><span>How does it work?</span></div><em class="y">Interested</em></div></figure><p class="note">Example replies, so you can see how it works.</p></section>
+<section class="w sec"><h2 class="rv">One month for one client.</h2><p class="lead rv">154.2K emails, and 672 people replied to say they were interested.</p><div class="rv" style="margin-top:40px"><figure class="inst draw" aria-label="Campaign report: 154.2K emails sent, 1.5% reply rate, 672 positive replies"><div class="is"><span class="av"></span><svg class="ii " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><svg class="ii " viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13M15.5 15.5L20 20"/></svg><svg class="ii " viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10l7 3 3 7zM10 13l5-5"/></svg><svg class="ii " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-8 5.5 5.5 0 0 1 10.7 0A4 4 0 0 1 17 18z"/></svg><svg class="ii " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><span class="bd"><svg class="ii " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><q>99+</q></span><span class="on"><svg class="ii " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/></svg></span></div><div class="im"><div class="ih"><b>Reports</b><span class="cr">Credits: 139</span><span class="gl">Get Leads</span></div><div class="ib"><div class="it"><span class="dd">Last month</span><span class="r">2026 recap</span><span class="r">Share Analytics</span><span class="r">Settings</span></div><div class="io"><div class="iot"><b>Outreach</b><span>View Outreach &nbsp;›</span></div><div class="ics"><div class="ic"><p><i style="background:#3E6FD9"></i>Total sent<svg class="inf" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v5M12 8v.01"/></svg></p><div class="iv">154.2K</div><p class="ip"><b class="">+154.9%</b> vs previous period</p></div><div class="ic"><p>Sequence started<svg class="inf" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v5M12 8v.01"/></svg></p><div class="iv">140K</div><p class="ip"><b class="">+187.9%</b> vs previous period</p></div><div class="ic"><p><i style="background:#4C9E72"></i>Reply rate<svg class="inf" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v5M12 8v.01"/></svg></p><div class="iv">1.5%<s>|</s><em>2.1K</em></div><p class="ip"><b class="">+68.7%</b> vs previous period</p></div><div class="ic"><p>Positive reply rate<svg class="inf" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v5M12 8v.01"/></svg></p><div class="iv">31.95%<s>|</s><em>672</em></div><p class="ip"><b class="bad">-2.6%</b> vs previous period</p></div></div><div class="ics2"><div class="ich"><p><i style="background:#3E6FD9"></i>Total sent <b>154.2K</b></p><div class="ig"><small class="t">10K</small><small class="z">0</small><svg viewBox="0 0 440 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3E6FD9" stop-opacity=".42"/><stop offset="1" stop-color="#3E6FD9" stop-opacity=".02"/></linearGradient></defs><path d="M0 118H440" stroke="#E4E8F0" vector-effect="non-scaling-stroke"/><path class="ar" fill="url(#gb)" d="M0.0 81.5 C7.4 81.5 14.8 81.5 22.2 81.5 C25.8 81.5 29.3 86.8 32.8 91.2 C37.2 96.8 41.7 118.0 46.1 118.0 C63.4 118.0 80.7 118.0 98.0 118.0 C102.2 118.0 106.4 72.4 110.7 72.4 C116.5 72.4 122.3 81.5 128.1 81.5 C133.4 81.5 138.7 81.5 144.0 81.5 C149.3 81.5 154.6 59.3 159.9 45.6 C164.1 34.7 168.4 7.4 172.6 7.4 C177.7 7.4 182.8 118.0 188.0 118.0 C192.6 118.0 197.1 26.2 201.7 26.2 C207.0 26.2 212.3 39.9 217.6 39.9 C222.4 39.9 227.1 12.5 231.9 12.5 C237.0 12.5 242.2 31.9 247.3 31.9 C252.9 31.9 258.6 31.9 264.2 31.9 C267.9 31.9 271.6 43.0 275.3 51.3 C279.7 61.2 284.2 92.3 288.6 92.3 C293.9 92.3 299.2 92.0 304.5 91.2 C308.3 90.7 312.2 26.2 316.1 26.2 C325.8 26.2 335.5 26.2 345.2 26.2 C350.2 26.2 355.1 49.6 360.0 49.6 C364.8 49.6 369.6 43.0 374.3 37.1 C378.2 32.2 382.1 12.5 386.0 12.5 C390.9 12.5 395.9 26.2 400.8 26.2 C409.6 26.2 418.5 26.2 427.3 26.2 C431.5 26.2 435.8 61.2 440.0 78.7 L440 118 L0 118Z"/><path class="iln" pathLength="1" stroke="#3E6FD9" d="M0.0 81.5 C7.4 81.5 14.8 81.5 22.2 81.5 C25.8 81.5 29.3 86.8 32.8 91.2 C37.2 96.8 41.7 118.0 46.1 118.0 C63.4 118.0 80.7 118.0 98.0 118.0 C102.2 118.0 106.4 72.4 110.7 72.4 C116.5 72.4 122.3 81.5 128.1 81.5 C133.4 81.5 138.7 81.5 144.0 81.5 C149.3 81.5 154.6 59.3 159.9 45.6 C164.1 34.7 168.4 7.4 172.6 7.4 C177.7 7.4 182.8 118.0 188.0 118.0 C192.6 118.0 197.1 26.2 201.7 26.2 C207.0 26.2 212.3 39.9 217.6 39.9 C222.4 39.9 227.1 12.5 231.9 12.5 C237.0 12.5 242.2 31.9 247.3 31.9 C252.9 31.9 258.6 31.9 264.2 31.9 C267.9 31.9 271.6 43.0 275.3 51.3 C279.7 61.2 284.2 92.3 288.6 92.3 C293.9 92.3 299.2 92.0 304.5 91.2 C308.3 90.7 312.2 26.2 316.1 26.2 C325.8 26.2 335.5 26.2 345.2 26.2 C350.2 26.2 355.1 49.6 360.0 49.6 C364.8 49.6 369.6 43.0 374.3 37.1 C378.2 32.2 382.1 12.5 386.0 12.5 C390.9 12.5 395.9 26.2 400.8 26.2 C409.6 26.2 418.5 26.2 427.3 26.2 C431.5 26.2 435.8 61.2 440.0 78.7"/></svg><u style="left:100%;top:65.6%;background:#3E6FD9"></u></div><div class="ix"><span>Nov 23</span><span>Dec 1</span><span>Dec 8</span><span>Dec 16</span><span>Dec 23</span></div></div><div class="ich"><p><i style="background:#4C9E72"></i>Total replies <b>2,530</b></p><div class="ig"><small class="t">230</small><small class="z">0</small><svg viewBox="0 0 440 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4C9E72" stop-opacity=".42"/><stop offset="1" stop-color="#4C9E72" stop-opacity=".02"/></linearGradient></defs><path d="M0 118H440" stroke="#E4E8F0" vector-effect="non-scaling-stroke"/><path class="ar" fill="url(#gg)" d="M0.0 108.4 C10.1 108.4 20.1 108.4 30.2 108.4 C36.4 108.4 42.7 116.6 49.0 116.9 C65.1 117.6 81.2 118.0 97.3 118.0 C101.7 118.0 106.2 106.7 110.7 106.7 C115.8 106.7 121.0 112.3 126.1 112.3 C131.0 112.3 135.9 105.0 140.9 105.0 C146.4 105.0 152.0 105.5 157.6 105.5 C162.1 105.5 166.6 93.0 171.0 93.0 C176.2 93.0 181.3 118.0 186.5 118.0 C191.8 118.0 197.2 87.0 202.6 75.5 C211.1 57.1 219.6 28.9 228.0 28.9 C233.6 28.9 239.2 29.5 244.8 29.5 C249.7 29.5 254.7 23.3 259.6 23.3 C263.6 23.3 267.6 33.0 271.6 41.4 C276.6 51.7 281.5 91.3 286.4 91.3 C291.8 91.3 297.1 91.3 302.5 91.3 C307.0 91.3 311.4 19.9 315.9 19.9 C320.6 19.9 325.3 51.6 330.0 51.6 C335.1 51.6 340.3 45.4 345.4 45.4 C354.4 45.4 363.3 82.8 372.3 82.8 C376.7 82.8 381.2 74.9 385.7 74.9 C390.6 74.9 395.5 83.4 400.4 83.4 C404.7 83.4 408.9 57.3 413.2 57.3 C418.5 57.3 423.9 80.9 429.3 89.6 C432.8 95.5 436.4 99.5 440.0 104.4 L440 118 L0 118Z"/><path class="iln" pathLength="1" stroke="#4C9E72" d="M0.0 108.4 C10.1 108.4 20.1 108.4 30.2 108.4 C36.4 108.4 42.7 116.6 49.0 116.9 C65.1 117.6 81.2 118.0 97.3 118.0 C101.7 118.0 106.2 106.7 110.7 106.7 C115.8 106.7 121.0 112.3 126.1 112.3 C131.0 112.3 135.9 105.0 140.9 105.0 C146.4 105.0 152.0 105.5 157.6 105.5 C162.1 105.5 166.6 93.0 171.0 93.0 C176.2 93.0 181.3 118.0 186.5 118.0 C191.8 118.0 197.2 87.0 202.6 75.5 C211.1 57.1 219.6 28.9 228.0 28.9 C233.6 28.9 239.2 29.5 244.8 29.5 C249.7 29.5 254.7 23.3 259.6 23.3 C263.6 23.3 267.6 33.0 271.6 41.4 C276.6 51.7 281.5 91.3 286.4 91.3 C291.8 91.3 297.1 91.3 302.5 91.3 C307.0 91.3 311.4 19.9 315.9 19.9 C320.6 19.9 325.3 51.6 330.0 51.6 C335.1 51.6 340.3 45.4 345.4 45.4 C354.4 45.4 363.3 82.8 372.3 82.8 C376.7 82.8 381.2 74.9 385.7 74.9 C390.6 74.9 395.5 83.4 400.4 83.4 C404.7 83.4 408.9 57.3 413.2 57.3 C418.5 57.3 423.9 80.9 429.3 89.6 C432.8 95.5 436.4 99.5 440.0 104.4"/></svg><u style="left:100%;top:87.0%;background:#4C9E72"></u></div><div class="ix"><span>Nov 23</span><span>Dec 1</span><span>Dec 8</span><span>Dec 16</span><span>Dec 23</span></div></div></div></div></div></div></figure></div><p class="note">Redrawn from a real campaign we worked on with a partner agency.</p>
+<div class="pr rv"><div><b data-n="21">21</b><h3>sales-qualified calls in 14 days.</h3><p>A US B2B logistics company, with no sales rep sending for them.</p></div><div><b data-n="64">64</b><h3>sales calls booked in 30 days.</h3><p>Hsien Jun Ong booked these from his own outreach. We helped him with the wording.</p></div></div>
+<figure class="yq rv"><blockquote>“I spoke to Ryan in May when our cold emails weren't doing great. He went through what to change, we made a load of changes after and got to around a 5% reply rate with really good customers. Would recommend talking to him.”</blockquote><figcaption><img src="img/proof/yash.jpg" alt="" width="48" height="48"><span><b>Yash Jain</b> We went through his setup and domains with him, and his team made the changes.</span></figcaption></figure></section>
+<section class="w sec"><h2 class="rv">What we do.</h2><div class="do rv"><div><strong>Find the right people</strong><p>You tell us who you want as clients. We build the list and check every email address before anything goes out.</p></div><div><strong>Write the emails</strong><p>Short, plain and about them. You read and approve every one before we send it.</p></div><div><strong>Protect your domain</strong><p>We send from a separate, warmed setup, so your main domain is never touched.</p></div><div><strong>Sort the replies</strong><p>Interested people go to the top. Anyone who says no comes off the list.</p></div></div></section>
+<section class="w sec" id="promise"><div class="gu rv"><div><h2>The promise, in plain English.</h2><p class="n">If 20 people haven't said they're interested within 90 days, you stop paying us and we keep going until they have.</p></div><dl><div><dt>What counts as interested</dt><dd>Someone at a company you agreed to target replies and wants to hear more, see details or talk.</dd></div><div><dt>When the 90 days start</dt><dd>The day your first email goes out, not the day you pay.</dd></div><div><dt>What we need from you</dt><dd>Approve the list and emails within two working days, and keep the same offer while we're sending.</dd></div><div><dt>When we won't offer it</dt><dd>If there aren't enough companies for you to sell to. We'll tell you that on the call.</dd></div></dl></div></section>
+<section class="w sec"><h2 class="rv">When it starts.</h2><div class="wk rv"><div><small>Week 1</small><h3>We set everything up</h3><p>Your list, your emails and the sending setup.</p></div><div><small>Weeks 2 and 3</small><h3>We warm it up</h3><p>New sending addresses need time before they can be trusted. Skipping this is how people end up in spam.</p></div><div><small>Week 4</small><h3>Your emails go out</h3><p>We start small and send more as the replies come in.</p></div></div></section>
+<section class="w sec book" id="book"><div><h2>Pick a time.</h2><p>Tell us what you sell and who buys it. We'll tell you if cold email makes sense for you.</p><p><a href="https://calendly.com/catalystsales/30min?utm_source=cold-email">Calendar not loading? Open it here.</a></p></div><div class="cal"><div class="calendly-inline-widget" data-url="https://calendly.com/catalystsales/30min?utm_source=cold-email&hide_gdpr_banner=1&primary_color=f26a21" style="min-width:280px;height:700px"></div></div></section></main>
+<footer class="foot"><div class="w"><div><b>Catalyst Workflows</b><small>© 2026. Not affiliated with LinkedIn or Instantly.</small></div><div><b>What we do</b><a href="linkedin-content.html">LinkedIn posts</a><a href="linkedin.html">Managed LinkedIn</a><a href="cold-email.html">Cold email</a><a href="/#results">Results</a></div><div><b>Free tools</b><a href="ghostwriter.html">Claude Ghostwriter</a><a href="kit.html">Outbound Kit</a><a href="vault.html">The Vault</a></div><div><b>Talk to us</b><a href="#book">Book a call</a></div></div></footer><script src="site.js"></script><script src="https://assets.calendly.com/assets/external/widget.js" async></script></body></html>

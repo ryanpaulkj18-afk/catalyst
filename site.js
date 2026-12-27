@@ -1,0 +1,10 @@
+(()=>{const d=document,still=matchMedia('(prefers-reduced-motion:reduce)').matches;d.documentElement.classList.add('js');
+setTimeout(()=>d.querySelectorAll('.hero *').forEach(e=>e.getAnimations&&e.getAnimations().forEach(a=>{try{a.finish()}catch(_){}})),3200);
+const tg=d.querySelectorAll('.tg'),R=d.documentElement,sync=()=>tg.forEach(b=>b.setAttribute('aria-pressed',R.classList.contains('dk')));sync();
+tg.forEach(b=>b.onclick=()=>{const on=R.classList.toggle('dk');try{localStorage.theme=on?'dark':'light'}catch(_){}sync()});
+const nav=d.querySelector('.nav'),m=d.querySelector('.menu');if(m)m.onclick=()=>m.setAttribute('aria-expanded',nav.classList.toggle('open'));
+d.addEventListener('click',e=>d.querySelectorAll('.links details[open]').forEach(x=>{if(!x.contains(e.target))x.open=false}));
+const count=e=>{const n=+e.dataset.n;if(still){e.textContent=n.toLocaleString('en-GB');return}const t0=performance.now(),D=1700;let end=false;setTimeout(()=>{end=true;e.textContent=n.toLocaleString('en-GB')},D+300);(function f(t){if(end)return;const p=Math.min(1,Math.max(0,(t-t0)/D));e.textContent=Math.round(n*(1-Math.pow(1-p,4))).toLocaleString('en-GB');p<1&&requestAnimationFrame(f)})(t0)};
+const io=new IntersectionObserver(a=>a.forEach(x=>{if(!x.isIntersecting)return;const e=x.target;io.unobserve(e);e.classList.add('in');e.querySelectorAll('[data-n]').forEach(count);e.dataset.n&&count(e)}),{threshold:.12});
+d.querySelectorAll('.rv,.draw').forEach(e=>io.observe(e));
+const st=[...d.querySelectorAll('.steps button')],sc=[...d.querySelectorAll('.scene')];if(st.length){let i=0,t;const go=n=>{i=n;st.forEach((b,k)=>b.setAttribute('aria-pressed',k===n));sc.forEach((s,k)=>s.classList.toggle('on',k===n))};const run=()=>{clearInterval(t);if(!still)t=setInterval(()=>go((i+1)%st.length),4200)};st.forEach((b,k)=>b.onclick=()=>{go(k);clearInterval(t)});go(0);new IntersectionObserver(e=>e[0].isIntersecting?run():clearInterval(t)).observe(d.querySelector('.steps'))}})();
